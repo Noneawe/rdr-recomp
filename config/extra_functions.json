@@ -1,0 +1,30 @@
+[
+ {
+  "start": "0x003C7E40",
+  "note": "pointer table of the USB pad driver, XPP"
+ },
+ {
+  "start": "0x003C9C62",
+  "note": "pointer table of the USB pad driver, XPP"
+ },
+ {
+  "start": "0x003C9CB4",
+  "note": "pointer table of the USB pad driver, XPP"
+ },
+ {
+  "start": "0x003CA097",
+  "note": "pointer table of the USB pad driver, XPP"
+ },
+ {
+  "start": "0x003CA6B6",
+  "note": "pointer table of the USB pad driver, XPP"
+ },
+ {
+  "start": "0x003CBAAF",
+  "note": "pointer table of the USB pad driver, XPP"
+ },
+ {
+  "start": "0x003CDF67",
+  "note": "pointer table of the USB pad driver, XPP"
+ }
+]

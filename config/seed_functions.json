@@ -1,0 +1,162 @@
+[
+ {
+  "start": "0x0001A548",
+  "note": "pointer from .rdata 0x00400838, inside 0x0001A490"
+ },
+ {
+  "start": "0x00037C11",
+  "note": "pointer from .rdata 0x003FD568, inside 0x00037BF2"
+ },
+ {
+  "start": "0x0004CBE9",
+  "note": "pointer from .text 0x001B05DE, inside 0x0004CBD0"
+ },
+ {
+  "start": "0x000E6022",
+  "note": "pointer from .rdata 0x003FFC80, inside 0x000E5F50"
+ },
+ {
+  "start": "0x001395C0",
+  "note": "pointer from .text 0x0013958D"
+ },
+ {
+  "start": "0x00151646",
+  "note": "pointer from .text 0x002CA719, inside 0x001514B0"
+ },
+ {
+  "start": "0x00165420",
+  "note": "pointer from .text 0x0016539C"
+ },
+ {
+  "start": "0x001DCA70",
+  "note": "pointer from .text 0x00336D66"
+ },
+ {
+  "start": "0x00240160",
+  "note": "called or pointed to, in no known function"
+ },
+ {
+  "start": "0x002F2078",
+  "note": "pointer from .data 0x00414528, inside 0x002F2070"
+ },
+ {
+  "start": "0x003535A4",
+  "note": "pointer from .data 0x0041E39C, inside 0x0035353C"
+ },
+ {
+  "start": "0x0035EA73",
+  "note": "pointer from XONLINE 0x00361145"
+ },
+ {
+  "start": "0x0036600B",
+  "note": "pointer from XON_RD 0x0081CE50"
+ },
+ {
+  "start": "0x00380DC6",
+  "note": "pointer from XNET 0x003817F9"
+ },
+ {
+  "start": "0x00395600",
+  "note": "pointer from BINKDATA 0x0082D24C"
+ },
+ {
+  "start": "0x00395610",
+  "note": "called or pointed to, in no known function"
+ },
+ {
+  "start": "0x00396590",
+  "note": "called or pointed to, in no known function"
+ },
+ {
+  "start": "0x00396880",
+  "note": "pointer from BINKDATA 0x0082D30C"
+ },
+ {
+  "start": "0x00397AD0",
+  "note": "called or pointed to, in no known function"
+ },
+ {
+  "start": "0x00397D20",
+  "note": "pointer from .rdata 0x003FDF88"
+ },
+ {
+  "start": "0x00397E00",
+  "note": "pointer from BINKDATA 0x0082D3DC"
+ },
+ {
+  "start": "0x00397F00",
+  "note": "pointer from BINKDATA 0x0082D3CC"
+ },
+ {
+  "start": "0x00398E40",
+  "note": "pointer from BINKDATA 0x0082D350"
+ },
+ {
+  "start": "0x00399120",
+  "note": "pointer from BINKDATA 0x0082D49C"
+ },
+ {
+  "start": "0x0039A3E0",
+  "note": "pointer from BINKDATA 0x0082D410"
+ },
+ {
+  "start": "0x0039A6C0",
+  "note": "pointer from BINKDATA 0x0082D55C"
+ },
+ {
+  "start": "0x0039ADC0",
+  "note": "pointer from BINKDATA 0x0082D564"
+ },
+ {
+  "start": "0x0039B110",
+  "note": "pointer from BINKDATA 0x0082D534"
+ },
+ {
+  "start": "0x0039B510",
+  "note": "pointer from BINKDATA 0x0082D4D0"
+ },
+ {
+  "start": "0x0039B800",
+  "note": "pointer from BINKDATA 0x0082D62C"
+ },
+ {
+  "start": "0x0039C4C0",
+  "note": "pointer from BINKDATA 0x0082D5B0"
+ },
+ {
+  "start": "0x0039C560",
+  "note": "pointer from BINKDATA 0x0082D5A0"
+ },
+ {
+  "start": "0x0039C620",
+  "note": "pointer from BINKDATA 0x0082D598"
+ },
+ {
+  "start": "0x0039C6C0",
+  "note": "pointer from BINKDATA 0x0082D370"
+ },
+ {
+  "start": "0x0039C800",
+  "note": "pointer from BINKDATA 0x0082D360"
+ },
+ {
+  "start": "0x0039CD60",
+  "note": "pointer from BINKDATA 0x0082D358"
+ },
+ {
+  "start": "0x0039CF60",
+  "note": "pointer from BINKDATA 0x0082D1F0"
+ },
+ {
+  "start": "0x0039D120",
+  "note": "pointer from BINKDATA 0x0082D1E0"
+ },
+ {
+  "start": "0x0039D3A0",
+  "note": "pointer from BINKDATA 0x0082D1E8"
+ },
+ {
+  "start": "0x0039D6C0",
+  "note": "pointer from BINKDATA 0x0082D1D8"
+ }
+]
